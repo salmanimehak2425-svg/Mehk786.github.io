@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crunchy Bites - Chips & Biscuits</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Crunchy Bites</h1>
+        <nav>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <span id="cart">Cart: 0 items</span>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h2>Fresh Chips & Biscuits Delivered!</h2>
+        <p>Indulge in the crunchiest snacks around.</p>
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="product">
+            <img src="chip1.jpg" alt="Salted Chips">
+            <h3>Salted Potato Chips</h3>
+            <p>$2.99</p>
+            <button onclick="addToCart('Salted Chips')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="biscuit1.jpg" alt="Chocolate Biscuits">
+            <h3>Chocolate Biscuits</h3>
+            <p>$3.49</p>
+            <button onclick="addToCart('Chocolate Biscuits')">Add to Cart</button>
+        </div>
+        <!-- Add more products as needed -->
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>At Crunchy Bites, we source the finest ingredients for our chips and biscuits. Baked fresh daily!</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <form>
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Crunchy Bites. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
